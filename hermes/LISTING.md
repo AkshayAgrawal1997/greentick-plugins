@@ -1,13 +1,13 @@
 # List GreenTick on Hermes Agent
 
-The connector is the live server at `https://backend.greentick.ai/mcp`. The plugin is this `hermes/` folder. Hermes reads `plugin.json` and `mcp.json` here. Submit a catalog entry that pins this directory with `subdir: hermes`.
+The connector is the live server at `https://api.greentick.ai/mcp`. The plugin is this `hermes/` folder. Hermes reads `plugin.json` and `mcp.json` here. Submit a catalog entry that pins this directory with `subdir: hermes`.
 
 Do this after the repository is public. A `gt_live_` key cannot connect. Do not put a client secret, token, or `Authorization` header in this folder.
 
 ## Before you submit
 
-1. Confirm `https://backend.greentick.ai/.well-known/oauth-protected-resource` and `https://backend.greentick.ai/.well-known/oauth-authorization-server` are public. The protected-resource `resource` is `https://backend.greentick.ai/mcp`. The authorization server advertises `client_id_metadata_document_supported` and `authorization_response_iss_parameter_supported`. It does not implement dynamic client registration.
-2. Hermes signs in with its public client, `https://nousresearch.github.io/hermes-agent/docs/oauth/client-metadata.json`, using PKCE and no client secret. The authorization server already allows `http://127.0.0.1` and `http://localhost` callbacks, which covers Hermes ports `27890`–`27894`. The consent screen returns `iss` set to `https://backend.greentick.ai`.
+1. Confirm `https://api.greentick.ai/.well-known/oauth-protected-resource` and `https://api.greentick.ai/.well-known/oauth-authorization-server` are public. The protected-resource `resource` is `https://api.greentick.ai/mcp`. The authorization server advertises `client_id_metadata_document_supported` and `authorization_response_iss_parameter_supported`. It does not implement dynamic client registration.
+2. Hermes signs in with its public client, `https://nousresearch.github.io/hermes-agent/docs/oauth/client-metadata.json`, using PKCE and no client secret. The authorization server already allows `http://127.0.0.1` and `http://localhost` callbacks, which covers Hermes ports `27890`–`27894`. The consent screen returns `iss` set to `https://api.greentick.ai`.
 3. `mcp.json` cannot set `auth: oauth`. The catalog README and `examples/config.oauth.yaml` tell the user to add `mcp_servers.greentick` and run `hermes mcp login greentick`. A same-named config entry replaces the package server, so `hermes mcp login` can see it.
 4. Run `hermes plugins validate` on this folder at the commit you will pin. Fix every failure before the pull request.
 5. Make this repository public before the listing goes live. It can stay private while you validate.

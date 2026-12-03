@@ -3,7 +3,7 @@
   "mcpServers": {
     "greentick": {
       "type": "streamable-http",
-      "url": "https://backend.greentick.ai/mcp"
+      "url": "https://api.greentick.ai/mcp"
     }
   }
 }

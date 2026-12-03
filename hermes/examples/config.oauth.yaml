@@ -3,7 +3,7 @@
 # Keep the name greentick. Hermes stores and refreshes the tokens.
 mcp_servers:
   greentick:
-    url: "https://backend.greentick.ai/mcp"
+    url: "https://api.greentick.ai/mcp"
     auth: oauth
     timeout: 120
     # Reads run immediately. A tool without readOnlyHint (send, publish, schedule,

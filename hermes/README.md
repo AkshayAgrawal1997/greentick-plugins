@@ -16,7 +16,7 @@ A portable package cannot ask for OAuth on its own. Add a same-named server to `
 ```yaml
 mcp_servers:
   greentick:
-    url: "https://backend.greentick.ai/mcp"
+    url: "https://api.greentick.ai/mcp"
     auth: oauth
     timeout: 120
     trust: untrusted
@@ -31,10 +31,10 @@ hermes mcp test greentick
 
 Sign in as the GreenTick account owner and choose a default WhatsApp Business account. Then ask to list approved templates, reply in an open chat, or schedule a broadcast. Nothing is sent, published, scheduled, enrolled, or enabled until you ask for that action. With `trust: untrusted`, a tool that is not marked read-only also asks before it runs.
 
-The server's protected-resource document sets `resource` to `https://backend.greentick.ai/mcp`. Hermes signs in against that URL. Keep the server name `greentick`.
+The server's protected-resource document sets `resource` to `https://api.greentick.ai/mcp`. Hermes signs in against that URL. Keep the server name `greentick`.
 
 To try this folder before it is on the catalog, copy it to `~/.hermes/plugins/greentick` and run `hermes plugins enable greentick`. The sign-in block above is still required.
 
 ## Data
 
-The plugin files store nothing. Hermes sends contacts, phone numbers, and message or template content to your GreenTick account through `https://backend.greentick.ai/mcp`, and GreenTick sends the WhatsApp message through Meta. Hermes keeps the OAuth tokens in its own token store. Retention follows the GreenTick privacy policy at https://greentick.ai/privacy-policy/.
+The plugin files store nothing. Hermes sends contacts, phone numbers, and message or template content to your GreenTick account through `https://api.greentick.ai/mcp`, and GreenTick sends the WhatsApp message through Meta. Hermes keeps the OAuth tokens in its own token store. Retention follows the GreenTick privacy policy at https://greentick.ai/privacy-policy/.
