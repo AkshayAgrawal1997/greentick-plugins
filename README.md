@@ -11,6 +11,8 @@ Public plugins for AI clients that talk to GreenTick. Each client has its own fo
 | `hermes/` | Hermes Agent plugin and catalog listing notes |
 | `openclaw/` | OpenClaw plugin and ClawHub listing notes |
 | `grok/` | Grok plugin and Grok Build listing notes |
+| `deepseek/` | DeepSeek Harness plugin and listing notes |
+| `muse/` | Muse connector listing notes |
 
 Claude Code installs it from this repository:
 
@@ -45,9 +47,17 @@ Grok Build installs the `grok/` folder. grok.com adds the same server as a custo
 grok plugin install AkshayAgrawal1997/greentick-plugins#grok --trust
 ```
 
+DeepSeek Harness installs the `deepseek/` folder on a Web or Desktop profile, then connects from Plugins. The steps are in `deepseek/README.md`:
+
+```
+dsh plugin --profile web add ./greentick-plugins/deepseek
+```
+
 Hermes Agent installs this folder, then signs in with a same-named server entry. The steps are in `hermes/README.md`:
 
 ```
 hermes plugins install AkshayAgrawal1997/greentick-plugins/hermes --no-enable
 hermes plugins enable greentick
 ```
+
+Muse has no plugin package. Submit the live server from `muse/LISTING.md` at https://platform.muse.ai.

@@ -1,0 +1,38 @@
+{
+  "name": "dsh-greentick",
+  "version": "1.0.0",
+  "description": "Send and manage WhatsApp messages, templates, broadcasts, and automations from a conversation.",
+  "type": "module",
+  "main": "index.js",
+  "icon": "./assets/logo.png",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "GreenTick",
+    "email": "hello@greentick.ai",
+    "url": "https://greentick.ai"
+  },
+  "homepage": "https://docs.greentick.ai/mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AkshayAgrawal1997/greentick-plugins.git",
+    "directory": "deepseek"
+  },
+  "keywords": ["greentick", "whatsapp", "mcp", "dsh-plugin"],
+  "engines": {
+    "dsh": ">=0.2.3-0 <0.3.0-0"
+  },
+  "files": [
+    "assets",
+    "skills",
+    "index.js",
+    "copy.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
