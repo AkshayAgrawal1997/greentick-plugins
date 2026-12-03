@@ -32,7 +32,7 @@ subdir: hermes
 version: "1.0.0"
 category: tools
 maintainer: GreenTick
-docs_url: https://docs.greentick.ai/mcp/introduction
+docs_url: https://docs.greentick.ai/mcp-server
 known_issues:
   - "mcp.json cannot declare OAuth. Add mcp_servers.greentick with auth: oauth and run hermes mcp login greentick."
 ```

@@ -7,10 +7,10 @@
     "name": "GreenTick",
     "url": "https://greentick.ai"
   },
-  "homepage": "https://docs.greentick.ai/mcp/introduction",
+  "homepage": "https://docs.greentick.ai/mcp-server",
   "license": "Apache-2.0",
   "repository": "https://github.com/AkshayAgrawal1997/greentick-plugins",
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://docs.greentick.ai/mcp/introduction",
+  "documentationUrl": "https://docs.greentick.ai/mcp-server",
   "privacyPolicyUrl": "https://greentick.ai/privacy-policy/"
 }

@@ -10,7 +10,7 @@
     "url": "https://github.com/AkshayAgrawal1997/greentick-plugins.git",
     "directory": "openclaw"
   },
-  "homepage": "https://docs.greentick.ai/mcp/introduction",
+  "homepage": "https://docs.greentick.ai/mcp-server",
   "files": [
     "assets",
     "examples",

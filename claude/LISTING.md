@@ -27,7 +27,7 @@ In the developer portal, choose Submit new, then MCP connector.
 - Authentication: Always required
 - Methods: Anthropic-held client credentials, plus CIMD so Claude Code can sign in
 - Client ID and secret: the confidential client from the step above. Anthropic holds the secret.
-- Documentation: `https://docs.greentick.ai/mcp/introduction`
+- Documentation: `https://docs.greentick.ai/mcp-server`
 - Support: `hello@greentick.ai`
 - Privacy policy: `https://greentick.ai/privacy-policy/`
 - Icon: the GreenTick logo

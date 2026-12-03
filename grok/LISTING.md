@@ -32,7 +32,7 @@ Open a pull request on `xai-org/plugin-marketplace` that adds one remote entry t
     "sha": "<40-character commit>",
     "path": "grok"
   },
-  "homepage": "https://docs.greentick.ai/mcp/introduction",
+  "homepage": "https://docs.greentick.ai/mcp-server",
   "keywords": ["greentick", "greentick whatsapp", "greentick mcp"],
   "domains": ["greentick.ai", "api.greentick.ai", "dashboard.greentick.ai", "docs.greentick.ai"]
 }
