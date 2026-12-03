@@ -5,10 +5,8 @@ version: 1.0.0
 author: GreenTick
 license: Apache-2.0
 platforms: [linux, macos, windows]
-metadata:
-  hermes:
-    tags: [WhatsApp, GreenTick, Account]
-    related_skills: [send-approved-template, reply-in-open-chat, schedule-broadcast]
+tags: [WhatsApp, GreenTick, Account]
+related_skills: [send-approved-template, reply-in-open-chat, schedule-broadcast]
 ---
 
 Call `list_wabas` before the first GreenTick action in the conversation. Do not ask the user to pick an account when a default is already saved and they did not name one.

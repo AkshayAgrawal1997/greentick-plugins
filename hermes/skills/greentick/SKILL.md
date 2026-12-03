@@ -5,10 +5,8 @@ version: 1.0.0
 author: GreenTick
 license: Apache-2.0
 platforms: [linux, macos, windows]
-metadata:
-  hermes:
-    tags: [WhatsApp, GreenTick, Messaging]
-    related_skills: [choose-account, send-approved-template, reply-in-open-chat, schedule-broadcast]
+tags: [WhatsApp, GreenTick, Messaging]
+related_skills: [choose-account, send-approved-template, reply-in-open-chat, schedule-broadcast]
 ---
 
 # GreenTick

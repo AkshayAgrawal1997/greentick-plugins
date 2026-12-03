@@ -1,0 +1,6 @@
+mcp_servers:
+  greentick:
+    url: "https://api.greentick.ai/mcp"
+    auth: oauth
+    timeout: 120
+    trust: untrusted

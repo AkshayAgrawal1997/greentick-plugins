@@ -5,10 +5,8 @@ version: 1.0.0
 author: GreenTick
 license: Apache-2.0
 platforms: [linux, macos, windows]
-metadata:
-  hermes:
-    tags: [WhatsApp, GreenTick, Billing]
-    related_skills: [choose-account]
+tags: [WhatsApp, GreenTick, Billing]
+related_skills: [choose-account]
 ---
 
 Resolve the account with the greentick:choose-account skill first. These tools only read.
