@@ -12,6 +12,7 @@ Public plugins for AI clients that talk to GreenTick. Each client has its own fo
 | `openclaw/` | OpenClaw plugin and ClawHub listing notes |
 | `grok/` | Grok plugin and Grok Build listing notes |
 | `deepseek/` | DeepSeek Harness plugin and listing notes |
+| `rakazo/` | Rakazo plugin and marketplace listing notes |
 | `muse/` | Muse connector listing notes |
 
 Claude Code installs it from this repository:
@@ -51,6 +52,12 @@ DeepSeek Harness installs the `deepseek/` folder on a Web or Desktop profile, th
 
 ```
 dsh plugin --profile web add ./greentick-plugins/deepseek
+```
+
+Rakazo installs this folder from Integrations → + → From GitHub, then signs in with the client id in `rakazo/README.md`. The folder URL is:
+
+```
+https://github.com/AkshayAgrawal1997/greentick-plugins/tree/main/rakazo
 ```
 
 Hermes Agent installs this folder, then signs in with a same-named server entry. The steps are in `hermes/README.md`:
