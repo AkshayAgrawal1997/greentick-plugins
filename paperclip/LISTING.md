@@ -20,7 +20,7 @@ The grant is personal. The signed-in owner is the GreenTick account the tools ac
 
 ## Submit
 
-Email `support@paperclip.ing` from `hello@greentick.ai`, and post the same request in `#dev` on https://discord.com/invite/paperclipai. Paperclip asks for that conversation before a pull request. An uncoordinated pull request can be closed. Open the pull request on `paperclipai/paperclip` only after they agree to review this connector. Do not claim a partnership, an approval, or that the connector is already listed.
+Email `support@paperclip.ing` from `hello@greentick.ai`, and post the same request in `#dev` on https://discord.com/invite/paperclipai. Paperclip asks for that conversation before a pull request. An uncoordinated pull request can be closed. The catalog pull request is https://github.com/paperclipai/paperclip/pull/23732. Do not claim a partnership, an approval, or that the connector is already listed.
 
 Subject: `GreenTick connector for the Paperclip catalog`
 
