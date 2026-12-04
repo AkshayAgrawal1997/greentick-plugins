@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "greentick": {
+      "url": "https://api.greentick.ai/mcp"
+    }
+  }
+}

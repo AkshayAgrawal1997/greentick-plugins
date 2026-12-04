@@ -14,6 +14,8 @@ Public plugins for AI clients that talk to GreenTick. Each client has its own fo
 | `deepseek/` | DeepSeek Harness plugin and listing notes |
 | `rakazo/` | Rakazo plugin and marketplace listing notes |
 | `muse/` | Muse connector listing notes |
+| `composio/` | Composio toolkit listing notes |
+| `trae/` | TRAE plugin and marketplace listing notes |
 
 Claude Code installs it from this repository:
 
@@ -68,3 +70,11 @@ hermes plugins enable greentick
 ```
 
 Muse has no plugin package. Submit the live server from `muse/LISTING.md` at https://platform.muse.ai.
+
+Composio has no plugin package. Submit the live server from `composio/LISTING.md` at https://composio.dev/partnerships/toolkit.
+
+TRAE has no public submit form. The plugin is the `trae/` folder. Send the listing email from `trae/LISTING.md`. The folder URL is:
+
+```
+https://github.com/AkshayAgrawal1997/greentick-plugins/tree/main/trae
+```
