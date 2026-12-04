@@ -16,6 +16,11 @@ Public plugins for AI clients that talk to GreenTick. Each client has its own fo
 | `muse/` | Muse connector listing notes |
 | `composio/` | Composio toolkit listing notes |
 | `trae/` | TRAE plugin and marketplace listing notes |
+| `cue/` | Cue Apps connector listing notes |
+| `perplexity/` | Perplexity connector proposal notes |
+| `nanoclaw/` | NanoClaw template listing notes |
+| `openbot/` | OpenBot Marketplace listing notes |
+| `paperclip/` | Paperclip connector listing notes |
 
 Claude Code installs it from this repository:
 
@@ -78,3 +83,13 @@ TRAE has no public submit form. The plugin is the `trae/` folder. Send the listi
 ```
 https://github.com/AkshayAgrawal1997/greentick-plugins/tree/main/trae
 ```
+
+Cue has no plugin package. Send the listing email from `cue/LISTING.md` to `contact@manus.im`. Cue Apps only shows connectors Cue has already listed.
+
+Perplexity has no plugin package. Submit the live server from `perplexity/LISTING.md` on the connector proposal form. Questions go to `connectors@perplexity.ai`.
+
+NanoClaw has no plugin package in this repository. A catalog entry is a pull request to `nanocoai/nanoclaw-templates` at `support/greentick`. Sign-in is not ready: OneCLI's custom connection is an API key, and this server rejects a `gt_live_` key. The steps are in `nanoclaw/LISTING.md`.
+
+OpenBot has no plugin package. Submit a catalog pull request from `openbot/LISTING.md` on `nightly-labs/openbot`. The app installs the live server at `https://api.greentick.ai/mcp`.
+
+Paperclip has no plugin package. Send the connector request from `paperclip/LISTING.md` to support@paperclip.ing, and open the catalog pull request only after Paperclip agrees to review it.

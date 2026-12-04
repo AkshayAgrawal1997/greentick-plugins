@@ -6,7 +6,7 @@ Do this after the OAuth server is deployed. A `gt_live_` key cannot connect. Do 
 
 ## Before you send the email
 
-1. Confirm `https://api.greentick.ai/.well-known/oauth-protected-resource` and `https://api.greentick.ai/.well-known/oauth-authorization-server` are public. The protected-resource `resource` is `https://api.greentick.ai/mcp`. The authorization server advertises `client_id_metadata_document_supported` and `authorization_response_iss_parameter_supported`. It does not implement dynamic client registration, and it does not advertise a `registration_endpoint`.
+1. Confirm `https://api.greentick.ai/.well-known/oauth-protected-resource` and `https://api.greentick.ai/.well-known/oauth-authorization-server` are public. The protected-resource `resource` is `https://api.greentick.ai/mcp`. The authorization server advertises `client_id_metadata_document_supported`, `authorization_response_iss_parameter_supported`, and `registration_endpoint` at `https://api.greentick.ai/oauth/register`. Registration accepts a public client only. The redirect must be `http://127.0.0.1`, `http://localhost`, or `http://[::1]`, any port, path `/callback` only. It returns client id `greentick-native` and no secret.
 2. Prepare a reviewer test account: a Starter, Standard, or Premium owner with more than one WhatsApp Business account, some contacts, one label, and one approved template. Sign-in must finish without an authenticator prompt, email code, magic link, or a developer. Put the password only in a private reply. Keep that account working for as long as the connector is listed.
 3. Make this repository public before the listing goes live. It can stay private while you write the email. The source to name is `https://github.com/AkshayAgrawal1997/greentick-plugins/tree/main/trae`.
 4. Copy `skills/` into `~/.trae/skills` on international TRAE, or `~/.trae-cn/skills` on TRAE China. Paste `mcp.json` at Settings > MCP > Add > Create Manually. Ask it to list accounts and approved templates, and do not send anything. Authenticate appears only after TRAE sends a redirect this server allows.
@@ -60,7 +60,8 @@ Sign-in page: https://dashboard.greentick.ai
 Scopes: mcp and offline_access
 PKCE: S256
 Client authentication: public client, token_endpoint_auth_method none, via a Client ID Metadata Document. client_id is the document URL. There is no client secret.
-Dynamic client registration: not implemented. There is no registration_endpoint.
+Dynamic client registration: https://api.greentick.ai/oauth/register
+That endpoint accepts a public client whose redirect is http://127.0.0.1, http://localhost, or http://[::1], any port, path /callback only. The client id is greentick-native. There is no client secret.
 A gt_live_ API key cannot connect. Do not configure an Authorization header.
 
 Please send the redirect URI your OAuth client uses, or the URL of your Client ID Metadata Document. We will allow that redirect and reply with a reviewer account. The account is a Starter, Standard, or Premium owner and has no second factor. Login URL: https://dashboard.greentick.ai
