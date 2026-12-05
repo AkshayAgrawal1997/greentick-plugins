@@ -11,7 +11,7 @@ hermes plugins install AkshayAgrawal1997/greentick-plugins/hermes --no-enable
 hermes plugins enable greentick
 ```
 
-A portable package cannot ask for OAuth on its own. Add a same-named server to `~/.hermes/config.yaml`. That entry replaces the copy in `mcp.json`. The block is in `examples/config.oauth.yaml`:
+A portable package cannot ask for OAuth on its own, and Hermes does not read a `config.yaml` from this package. Add a same-named server to `~/.hermes/config.yaml`. That entry replaces the copy in `mcp.json`. Paste the block in `examples/config.oauth.yaml`:
 
 ```yaml
 mcp_servers:
@@ -29,7 +29,7 @@ hermes mcp login greentick
 hermes mcp test greentick
 ```
 
-Sign in as the GreenTick account owner and choose a default WhatsApp Business account. Then ask to list approved templates, reply in an open chat, or schedule a broadcast. Nothing is sent, published, scheduled, enrolled, or enabled until you ask for that action. With `trust: untrusted`, a tool that is not marked read-only also asks before it runs.
+Sign in as the GreenTick account owner and choose a default WhatsApp Business account. Then ask to list approved templates, reply in an open chat, or schedule a broadcast. Nothing is sent, published, scheduled, enrolled, or enabled until you ask for that action. `plugin.json` sets this server to `trust: untrusted` and `timeout: 120`. A tool that is not marked read-only asks before it runs.
 
 The server's protected-resource document sets `resource` to `https://api.greentick.ai/mcp`. Hermes signs in against that URL. Keep the server name `greentick`.
 

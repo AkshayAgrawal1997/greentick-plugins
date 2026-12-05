@@ -11,5 +11,15 @@
   "homepage": "https://docs.greentick.ai/mcp-server",
   "repository": "https://github.com/AkshayAgrawal1997/greentick-plugins",
   "license": "Apache-2.0",
-  "keywords": ["whatsapp", "greentick", "templates", "broadcasts", "mcp"]
+  "keywords": ["whatsapp", "greentick", "templates", "broadcasts", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "greentick": {
+          "trust": "untrusted",
+          "timeout": 120
+        }
+      }
+    }
+  }
 }
