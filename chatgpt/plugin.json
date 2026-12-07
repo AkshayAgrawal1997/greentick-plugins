@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "greentick",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Send and manage WhatsApp messages, templates, broadcasts, and automations from a conversation.",
   "author": {
     "name": "GreenTick",
@@ -99,7 +99,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Initial release. Sign in to a GreenTick account and use WhatsApp templates, chats, broadcasts, and automations from ChatGPT or Codex."
+        "release_notes": "Sign-in uses ChatGPT's public client with PKCE and no client secret. The connection can be confirmed after the account owner allows access."
       }
     }
   }
