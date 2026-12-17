@@ -21,3 +21,7 @@ Nothing is sent, published, scheduled, enrolled, deleted, or switched on until y
 ## Data
 
 The plugin files store nothing. Claude sends contacts, phone numbers, and message or template content to your GreenTick account through `https://api.greentick.ai/mcp`, and GreenTick sends the WhatsApp message through Meta. Retention follows the GreenTick privacy policy at https://greentick.ai/privacy-policy/.
+
+## Another model writes the answer
+
+Suggested replies, AI bot replies, and template drafts are written by another model, not by Claude. The account owner chooses the bot model. OpenAI, Google, or Anthropic runs that model. OpenAI writes the template drafts.
