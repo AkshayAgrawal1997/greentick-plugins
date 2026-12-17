@@ -1,7 +1,7 @@
 {
   "name": "greentick",
   "displayName": "GreenTick",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "Send, publish, and delete WhatsApp messages, templates, broadcasts, and automations. Does not take payment.",
   "author": {
     "name": "GreenTick",
