@@ -1,7 +1,7 @@
 {
   "name": "greentick",
   "displayName": "GreenTick",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Send, publish, and delete WhatsApp messages, templates, broadcasts, and automations. Does not take payment.",
   "author": {
     "name": "GreenTick",
@@ -10,7 +10,6 @@
   "homepage": "https://docs.greentick.ai/mcp-server",
   "license": "Apache-2.0",
   "repository": "https://github.com/AkshayAgrawal1997/greentick-plugins",
-  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.greentick.ai/mcp-server",
   "supportUrl": "https://greentick.ai/contact-us/",
   "privacyPolicyUrl": "https://greentick.ai/privacy-policy/",
