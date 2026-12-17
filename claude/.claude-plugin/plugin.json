@@ -1,7 +1,7 @@
 {
   "name": "greentick",
   "displayName": "GreenTick",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "description": "Send, publish, and delete WhatsApp messages, templates, and broadcasts. Does not take payment. Suggested replies and bot answers are written by OpenAI, Google, or Anthropic, not Claude.",
   "author": {
     "name": "GreenTick",
