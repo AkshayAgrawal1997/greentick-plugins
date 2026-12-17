@@ -17,8 +17,8 @@ const GUIDANCE = [
   "If no `mcp__greentick__*` tool appears, GreenTick is not connected yet. Ask the user to connect it on the GreenTick plugin page in Plugins.",
   "Use the signed-in GreenTick account for WhatsApp. Call `mcp__greentick__list_wabas` before the first GreenTick action.",
   "When the account is unnamed, the user names an account, or a send needs a phone line, resolve the account before the change.",
-  "Send, publish, schedule, enroll, enable, import, assign, or delete only after the user asks for that action. A draft or a preview stops and waits. Schedule a broadcast with preview_broadcast, then schedule_broadcast after the user accepts the recipient count. Do not tell the user to schedule it in the GreenTick dashboard.",
-  "Plan changes stay on Manage Plan in the GreenTick dashboard. Use only a WhatsApp Business account this owner owns.",
+  "Send, publish, schedule, enroll, enable, import, assign, or delete only after the user asks for that action. A draft or a preview stops and waits. Schedule a broadcast with preview_broadcast, then schedule_broadcast after the user accepts the recipient count. schedule_broadcast is how that broadcast is scheduled.",
+  "This connection does not buy, change, pause, cancel, or pay a plan. Use a WhatsApp Business account this owner owns.",
   "When a tool returns needsInput, ask for each missing field and wait. Do not invent a value. Do not describe a failed send as delivered.",
   "A `gt_live_` key cannot connect. Skill steps name tools by their raw name, such as `list_wabas`. Call `mcp__greentick__` plus that name.",
 ].join(" ");

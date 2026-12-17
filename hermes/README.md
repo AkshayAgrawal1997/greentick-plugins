@@ -35,6 +35,18 @@ The server's protected-resource document sets `resource` to `https://api.greenti
 
 To try this folder before it is on the catalog, copy it to `~/.hermes/plugins/greentick` and run `hermes plugins enable greentick`. The sign-in block above is still required.
 
+## What the server can do
+
+The server at `https://api.greentick.ai/mcp` can send, publish, delete, and change access. It does not take payment.
+
+- **Send.** A WhatsApp message, media file, approved template, Flow, or catalog message, one chat at a time. A broadcast goes to a saved label. An ad conversion can be sent for chats that came from an ad.
+- **Publish.** A workflow or a Flow, and a template submitted to Meta.
+- **Delete.** A template, workflow, Flow, broadcast, contact, label, attribute, bot, knowledge source, webhook, or a scheduled message that has not sent yet.
+- **Change access.** The default WhatsApp account or phone line, who a chat is assigned to, whether a workflow or bot is on, and webhook subscriptions.
+- **Payment.** These tools do not buy, change, pause, cancel, or pay a plan.
+
+Nothing is sent, published, scheduled, enrolled, deleted, or switched on until you ask.
+
 ## Data
 
 The plugin files store nothing. Hermes sends contacts, phone numbers, and message or template content to your GreenTick account through `https://api.greentick.ai/mcp`, and GreenTick sends the WhatsApp message through Meta. Hermes keeps the OAuth tokens in its own token store. Retention follows the GreenTick privacy policy at https://greentick.ai/privacy-policy/.

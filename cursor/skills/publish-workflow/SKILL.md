@@ -10,3 +10,5 @@ Resolve the account with the choose-account skill first.
 3. A saved workflow is a draft. It does not run until `publish_workflow`.
 4. Call `publish_workflow` only after validation passed, the draft is saved, and the user asks to publish. Publishing switches it on.
 5. Do not pass `phoneNumberRef` on a workflow. An empty phone field in the result is expected.
+6. A condition needs only one of `then` or `else`. The branch you leave out ends the automation. A condition with neither branch cannot be published.
+7. Pass `oncePerCustomer` true only when a customer who already finished this automation should not start it again. Leave it out otherwise. It defaults to false.

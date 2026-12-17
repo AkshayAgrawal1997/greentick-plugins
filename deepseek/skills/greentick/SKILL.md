@@ -7,7 +7,7 @@ description: Use a signed-in GreenTick account for WhatsApp messages, templates,
 
 Use the signed-in owner's GreenTick account. Tools are named `mcp__greentick__` plus the raw name below. Load the skill that matches the request before the first tool call.
 
-Nothing is sent, published, scheduled, enrolled, enabled, or deleted until the user asks for that action. Do not buy, change, pause, cancel, or pay a plan. Those stay on Manage Plan in the GreenTick dashboard.
+Nothing is sent, published, scheduled, enrolled, enabled, or deleted until the user asks for that action. This connection does not buy, change, pause, cancel, or pay a plan.
 
 ## When to use
 
