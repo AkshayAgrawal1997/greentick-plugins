@@ -4,12 +4,6 @@ Use a signed-in GreenTick account to send WhatsApp messages, file templates, sch
 
 ## Use it
 
-Install this plugin from the GreenTick marketplace:
-
-```
-/plugin install greentick --marketplace AkshayAgrawal1997/greentick-plugins
-```
-
 Connect the GreenTick connector. Sign in as the GreenTick account owner and choose a default WhatsApp Business account. Then ask Claude to list approved templates, reply in an open chat, or schedule a broadcast. Claude does not send, publish, schedule, enroll, or enable anything until you ask for that action.
 
 ## What the server can do
