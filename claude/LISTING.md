@@ -46,7 +46,7 @@ Choose Submit new, then Plugin bundle.
 
 Select Validate. Fix every Blocking finding, push, and validate that commit again. A result belongs to one commit.
 
-Listing details are read from `plugin.json` and this folder's `README.md`. The name `greentick` does not change after release. Raise `version` in `plugin.json` on every later release. Version 1.0.3 keeps `documentationUrl`, `supportUrl`, `privacyPolicyUrl`, and `termsOfServiceUrl`. The manifest and skills do not name an image file. The README says what the server can send, publish, delete, and change. Those are listing fields.
+Listing details are read from `plugin.json` and this folder's `README.md`. The name `greentick` does not change after release. Raise `version` in `plugin.json` on every later release. Version 1.0.4 keeps `documentationUrl`, `supportUrl`, `privacyPolicyUrl`, and `termsOfServiceUrl`. This folder ships no image or font file. The README says what the server can send, publish, delete, and change. Those are listing fields.
 
 The directory also reads the live tool schemas at `https://api.greentick.ai/mcp`. Deploy the API before the next check. A broadcast uses a label, and an enrollment takes one phone number per call. The directory rejects a send tool whose schema takes a list of phone numbers.
 
