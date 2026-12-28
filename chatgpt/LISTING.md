@@ -9,7 +9,7 @@ Do this after the OAuth change that allows the ChatGPT redirect is deployed. A `
 1. Sign in to the OpenAI Platform as an owner of the organization that will publish GreenTick. Complete business verification so the directory can show the GreenTick name. Open Plugins from https://platform.openai.com.
 2. Confirm `https://api.greentick.ai/.well-known/oauth-protected-resource`, `https://api.greentick.ai/.well-known/oauth-authorization-server`, and `https://api.greentick.ai/.well-known/openid-configuration` are public. The OpenID document must include `code_challenge_methods_supported` with `S256` and a `userinfo_endpoint` at `https://api.greentick.ai/oauth/userinfo`. The authorization server must advertise `authorization_response_iss_parameter_supported`, `client_id_metadata_document_supported`, and `token_endpoint_auth_methods_supported` including `none` and `private_key_jwt`. Leave OIDC on. ChatGPT confirms the connection by reading the signed-in account from that userinfo URL.
 3. The authorization server allows `https://chatgpt.com/connector_platform_oauth_redirect` and `https://chatgpt.com/connector/oauth/{callback_id}`. `mcp.json` names ChatGPT's public client, `https://chatgpt.com/oauth/client.json`, with `tokenEndpointAuthMethod` set to `none`. Leave the client secret empty. Sign-in uses PKCE. The consent screen returns `iss` set to `https://api.greentick.ai`.
-4. Prepare a reviewer test account: a Starter, Standard, or Premium owner with more than one WhatsApp Business account, some contacts, one label, and one approved template. The account must finish sign-in without an authenticator prompt, email code, or magic link. Put the password only in the portal.
+4. Prepare a reviewer test account: a Starter, Standard, or Premium owner with more than one WhatsApp Business account, some contacts, one label, and one approved template. Its email must already be verified in GreenTick, because the consent page does not ask for verification and ChatGPT is told whether the email is verified. The account must finish sign-in without an authenticator prompt, email code, or magic link. Before each submission, connect with this account in ChatGPT from a private window. Put the password only in the portal.
 5. Record a walkthrough of the five positive cases and three refusals in `plugin.json`. Host it at an HTTPS URL you can leave up for review.
 6. Make this repository public before the listing goes live. It can stay private while you validate.
 
@@ -22,7 +22,7 @@ cd chatgpt
 zip -r ../greentick-chatgpt.zip . -x '*.DS_Store'
 ```
 
-`plugin.json` holds the listing text, starter prompts, test cases, and release notes. `mcp.json` points at `https://api.greentick.ai/mcp` and signs in as ChatGPT's public client with no client secret. Raise `version` in `plugin.json` on every later release. The name `greentick` does not change after release. Version 1.0.1 replaces the 1.0.0 sign-in method. Upload it as a new version. Reconnect on 1.0.0 keeps the old method.
+`plugin.json` holds the listing text, starter prompts, test cases, and release notes. `mcp.json` points at `https://api.greentick.ai/mcp` and signs in as ChatGPT's public client with no client secret. Raise `version` in `plugin.json` on every later release. The name `greentick` does not change after release. Version 1.0.1 replaces the 1.0.0 sign-in method. Reconnect on 1.0.0 keeps the old method. Version 1.0.2 updates the skills to match the current tools and is the one to upload.
 
 ## Upload and connect
 
@@ -39,7 +39,7 @@ Open MCPs, select `greentick`, and connect.
 
 Host the domain-verification token as plain text at the URL the portal shows. It is `https://api.greentick.ai/.well-known/openai-apps-challenge` when the challenge is on the API host. Return only that token. Do not commit it.
 
-Sign in as the reviewer account and wait until the connection is confirmed, then wait for the tool scan. Fix server findings, deploy, and rescan. Reconnect on version 1.0.0 keeps failing. Upload version 1.0.1, reload the MCPs page, then click Reconnect once.
+Sign in as the reviewer account and wait until the connection is confirmed, then wait for the tool scan. Fix server findings, deploy, and rescan. Reconnect on version 1.0.0 keeps failing. Upload version 1.0.2, reload the MCPs page, then click Reconnect once. If sign-in fails, the API log has a line that starts with `oauth token failed` or `oauth userinfo failed` and gives the reason.
 
 ## Submit for review
 
