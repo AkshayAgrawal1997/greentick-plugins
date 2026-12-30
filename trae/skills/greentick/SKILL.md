@@ -7,7 +7,7 @@ description: "Use a signed-in GreenTick account for WhatsApp messages, templates
 
 Use the signed-in owner's GreenTick account. Tools come from the `greentick` MCP server. Load `choose-account` before the first tool call, then load the skill that matches the request.
 
-Nothing is sent, published, scheduled, enrolled, enabled, or deleted until the user asks for that action. This connection does not buy, change, pause, cancel, or pay a plan.
+Nothing is sent, published, scheduled, booked, enrolled, enabled, or deleted until the user asks for that action. This connection does not buy, change, pause, cancel, or pay a plan.
 
 ## When to use
 
@@ -29,6 +29,7 @@ Follow the skill that matches the request:
 | Assign a Live Chat thread | `assign-live-chat` |
 | Share or add a catalog product | `send-catalog-product` |
 | Publish or send a WhatsApp Flow | `send-whatsapp-flow` |
+| Book, move, or cancel an appointment, or send the booking form | `manage-bookings` |
 | Read the plan, usage, or an invoice | `check-plan-usage` |
 
 ## Pitfalls

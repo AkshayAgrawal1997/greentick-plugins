@@ -122,11 +122,13 @@ create_webhook returns a signing secret once, to the signed-in owner. Do not log
 
 Perplexity discovers the full tool list from `https://api.greentick.ai/mcp`. A tool that both reads and writes is a write. A send, schedule, enroll, or publish that messages someone is a sensitive write.
 
-Read: `list_wabas`, `list_templates`, `get_template`, `list_conversations`, `list_conversation_messages`, `suggest_reply`, `preview_broadcast`, `get_plan`, `get_usage`, `list_contacts`, `list_labels`
+Read: `list_wabas`, `list_templates`, `get_template`, `list_conversations`, `list_conversation_messages`, `suggest_reply`, `preview_broadcast`, `get_plan`, `get_usage`, `list_contacts`, `list_labels`, `list_booking_services`, `get_booking_availability`, `list_bookings`, `get_booking`, `list_booking_payments`
 
-Write: `set_default_waba`, `create_template`, `create_contacts`, `create_broadcast`, `delete_broadcast`, `cancel_scheduled_message`, `create_webhook`
+Write: `set_default_waba`, `create_template`, `create_contacts`, `create_broadcast`, `delete_broadcast`, `cancel_scheduled_message`, `create_webhook`, `create_booking_service`, `create_booking_profile`, `set_booking_attendance`, `mark_booking_paid`
 
-Sensitive write: `send_message`, `send_conversation_media`, `send_flow`, `schedule_broadcast`, `enroll_automation`, `publish_workflow`, `set_workflow_active`, `enable_ai_bot`, `publish_flow`
+Sensitive write: `send_message`, `send_conversation_media`, `send_flow`, `schedule_broadcast`, `enroll_automation`, `publish_workflow`, `set_workflow_active`, `enable_ai_bot`, `publish_flow`, `send_booking_form`, `create_booking`, `reschedule_booking`, `cancel_booking`
+
+`send_booking_form`, `create_booking`, `reschedule_booking`, and `cancel_booking` message the WhatsApp customer. `create_booking` for a service that takes online payment sends the customer a payment request. The customer pays in their own payment app. No tool charges a card or refunds a payment. `list_booking_payments` only reads. The booking tools need the Standard or Premium plan.
 
 `send_product_message`, `send_product_list`, and `send_product_carousel` send a product card. They do not charge a card. `mark_message_read` and `mark_conversation_read` send a read receipt to the WhatsApp customer.
 

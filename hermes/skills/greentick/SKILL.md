@@ -13,7 +13,7 @@ related_skills: [choose-account, send-approved-template, reply-in-open-chat, sch
 
 Use the signed-in owner's GreenTick account. Tools come from the `greentick` MCP server. Load `greentick:choose-account` before the first tool call, then load the skill that matches the request.
 
-Nothing is sent, published, scheduled, enrolled, enabled, or deleted until the user asks for that action. This connection does not buy, change, pause, cancel, or pay a plan.
+Nothing is sent, published, scheduled, booked, enrolled, enabled, or deleted until the user asks for that action. This connection does not buy, change, pause, cancel, or pay a plan.
 
 ## When to use
 
@@ -35,6 +35,7 @@ Load a skill by its namespaced name:
 | Assign a Live Chat thread | `greentick:assign-live-chat` |
 | Share or add a catalog product | `greentick:send-catalog-product` |
 | Publish or send a WhatsApp Flow | `greentick:send-whatsapp-flow` |
+| Book, move, or cancel an appointment, or send the booking form | `greentick:manage-bookings` |
 | Read the plan, usage, or an invoice | `greentick:check-plan-usage` |
 
 ## Pitfalls

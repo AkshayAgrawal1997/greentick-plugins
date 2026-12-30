@@ -7,7 +7,7 @@ description: Use a signed-in GreenTick account for WhatsApp messages, templates,
 
 Use the signed-in owner's GreenTick account. Tools are named `mcp__greentick__` plus the raw name below. Load the skill that matches the request before the first tool call.
 
-Nothing is sent, published, scheduled, enrolled, enabled, or deleted until the user asks for that action. This connection does not buy, change, pause, cancel, or pay a plan.
+Nothing is sent, published, scheduled, booked, enrolled, enabled, or deleted until the user asks for that action. This connection does not buy, change, pause, cancel, or pay a plan.
 
 ## When to use
 
@@ -27,6 +27,7 @@ Nothing is sent, published, scheduled, enrolled, enabled, or deleted until the u
 | Assign a Live Chat thread | assign-live-chat | `mcp__greentick__list_conversations` |
 | Share or add a catalog product | send-catalog-product | `mcp__greentick__list_catalogs` |
 | Publish or send a WhatsApp Flow | send-whatsapp-flow | `mcp__greentick__get_limits` |
+| Book, move, or cancel an appointment, or send the booking form | manage-bookings | `mcp__greentick__list_booking_services` |
 | Read the plan, usage, or an invoice | check-plan-usage | `mcp__greentick__get_plan` |
 
 Skill steps name tools without the `mcp__greentick__` prefix. Call the prefixed name.
